@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Explore Pakistan</title>
+
+    <style>
+
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family:Arial;
+        }
+
+        body{
+            background:#f4f4f4;
+        }
+
+        /* Navbar */
+
+        nav{
+            background:#0a3d62;
+            padding:15px;
+            display:flex;
+            justify-content:space-between;
+            align-items:center;
+        }
+
+        nav h1{
+            color:white;
+        }
+
+        nav ul{
+            display:flex;
+            list-style:none;
+        }
+
+        nav ul li{
+            margin:0 15px;
+        }
+
+        nav ul li a{
+            color:white;
+            text-decoration:none;
+            font-size:18px;
+        }
+
+        /* Hero Section */
+
+        .hero{
+            height:90vh;
+            background:url('');
+            background-size:cover;
+            background-position:center;
+            display:flex;
+            justify-content:center;
+            align-items:center;
+            flex-direction:column;
+            color:white;
+            text-align:center;
+        }
+
+        .hero h2{
+            font-size:60px;
+        }
+
+        .hero p{
+            font-size:22px;
+            margin-top:10px;
+        }
+
+        .btn{
+            margin-top:20px;
+            padding:12px 25px;
+            background:#f39c12;
+            color:white;
+            text-decoration:none;
+            border-radius:5px;
+        }
+
+        /* Places Section */
+
+        .places{
+            padding:50px;
+            text-align:center;
+        }
+
+        .places h2{
+            margin-bottom:40px;
+            font-size:40px;
+        }
+
+        .card-container{
+            display:flex;
+            justify-content:center;
+            gap:20px;
+            flex-wrap:wrap;
+        }
+
+        .card{
+            background:white;
+            width:300px;
+            border-radius:10px;
+            overflow:hidden;
+            box-shadow:0 4px 8px rgba(0,0,0,0.2);
+        }
+
+        .card img{
+            width:100%;
+            height:200px;
+        }
+
+        .card h3{
+            margin:15px 0;
+        }
+
+        .card p{
+            padding:0 15px 20px;
+        }
+
+        /* Services */
+
+        .services{
+            background:#dff9fb;
+            padding:50px;
+            text-align:center;
+        }
+
+        .service-box{
+            display:flex;
+            justify-content:center;
+            gap:20px;
+            margin-top:30px;
+            flex-wrap:wrap;
+        }
+
+        .box{
+            background:white;
+            padding:30px;
+            width:250px;
+            border-radius:10px;
+        }
+
+        /* Contact */
+
+        .contact{
+            padding:50px;
+            text-align:center;
+        }
+
+        form{
+            max-width:500px;
+            margin:auto;
+        }
+
+        input, textarea{
+            width:100%;
+            padding:12px;
+            margin:10px 0;
+        }
+
+        button{
+            padding:12px 25px;
+            background:#0a3d62;
+            color:white;
+            border:none;
+        }
+
+        /* Footer */
+
+        footer{
+            background:#0a3d62;
+            color:white;
+            text-align:center;
+            padding:20px;
+            margin-top:30px;
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <!-- Navbar -->
+
+    <nav>
+        <h1>Explore Pakistan</h1>
+
+        <ul>
+            <li><a href="#">Home</a></li>
+            <li><a href="#">Places</a></li>
+            <li><a href="#">Services</a></li>
+            <li><a href="#">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- Hero Section -->
+
+    <section class="hero">
+
+        <h2>Travel With Us</h2>
+
+        <p>Discover Beautiful Places in Pakistan</p>
+
+        <a href="#" class="btn">Explore Now</a>
+
+    </section>
+
+    <!-- Places Section -->
+
+    <section class="places">
+
+        <h2>Famous Places</h2>
+
+        <div class="card-container">
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb">
+
+                <h3>Hunza Valley</h3>
+
+                <p>Beautiful mountains and lakes.</p>
+            </div>
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1491553895911-0055eca6402d">
+
+                <h3>Swat Valley</h3>
+
+                <p>Known as the Switzerland of Pakistan.</p>
+            </div>
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee">
+
+                <h3>Skardu</h3>
+
+                <p>Amazing views and cold weather.</p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Services -->
+
+    <section class="services">
+
+        <h2>Our Services</h2>
+
+        <div class="service-box">
+
+            <div class="box">
+                <h3>Hotel Booking</h3>
+                <p>Best hotels at affordable prices.</p>
+            </div>
+
+            <div class="box">
+                <h3>Tour Guide</h3>
+                <p>Professional travel guides available.</p>
+            </div>
+
+            <div class="box">
+                <h3>Transport</h3>
+                <p>Comfortable transport service.</p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Contact -->
+
+    <section class="contact">
+
+        <h2>Contact Us</h2>
+
+        <form>
+
+            <input type="text" placeholder="Enter Name">
+
+            <input type="email" placeholder="Enter Email">
+
+            <textarea rows="5" placeholder="Message"></textarea>
+
+            <button>Send</button>
+
+        </form>
+
+    </section>
+
+    <!-- Footer -->
+
+    <footer>
+
+        <p>© 2026 Explore Pakistan | All Rights Reserved</p>
+
+    </footer>
+
+</body>
+</html>
